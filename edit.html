@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>তালিকা সম্পাদনা</title>
-<style>*{box-sizing:border-box}body{font-family:system-ui,sans-serif;max-width:640px;margin:auto;padding:12px;background:#f6f8f7}fieldset{background:#fff;border:1px solid #cdd;border-radius:12px;margin:0 0 12px}input{width:100%;font:inherit;padding:8px;margin:3px 0}button{font:inherit;padding:8px 14px;margin:4px 4px 0 0;border-radius:8px;border:1px solid #17767c;background:#fff}.main{background:#17767c;color:#fff;width:100%;padding:12px}</style></head><body>
+<style>*{box-sizing:border-box}body{font-family:system-ui,sans-serif;max-width:640px;margin:auto;padding:12px;background:#f6f8f7}fieldset{background:#fff;border:1px solid #cdd;border-radius:12px;margin:0 0 12px}select,input{width:100%;font:inherit;padding:8px;margin:3px 0}button{font:inherit;padding:8px 14px;margin:4px 4px 0 0;border-radius:8px;border:1px solid #17767c;background:#fff}.main{background:#17767c;color:#fff;width:100%;padding:12px}</style></head><body>
 <h2>তালিকা সম্পাদনা</h2><p>পরিবর্তন শেষে সেই অংশের নামানোর বোতামে চাপ দিন, তারপর ফাইলটি GitHub-এ আপলোড করুন।</p>
 <h3>উস্তাদবৃন্দ</h3><div id="teachers"></div><h3>ভ্রমণ</h3><div id="travel"></div>
 <script>window.TEACHERS=[
@@ -125,9 +125,10 @@
 function editor(id,key,file,L){var d=(window[key]||[]).slice(),root=document.getElementById(id),list=document.createElement('div');root.appendChild(list);
 function btn(p,x,fn,c){var e=document.createElement('button');e.textContent=x;e.onclick=fn;if(c)e.className=c;p.appendChild(e)}
 function draw(){list.textContent='';d.forEach(function(t,i){var s=document.createElement('fieldset'),g=document.createElement('legend');g.textContent=i+1;s.appendChild(g);
+if(key==='TEACHERS'){var m=document.createElement('select');[["দাওরায়ে হাদিস", "Dawra-e-Hadith", "دورة الحديث"], ["উলূমুল হাদিস", "Ulum al-Hadith", "علوم الحديث"], ["ইলমুল কিরাআত", "Ilm al-Qira'at", "علم القراءات"], ["মিশকাত", "Mishkat", "مشكاة المصابيح"], ["শরহে বেকায়া", "Sharh al-Wiqayah", "شرح الوقاية"], ["হিফজ বিভাগ", "Hifz", "تحفيظ القرآن"], ["অন্যান্য", "Other", "أخرى"]].forEach(function(g){var o=document.createElement('option');o.value=g[0];o.textContent='জামাত: '+g[0];m.appendChild(o)});m.value=t.group||'দাওরায়ে হাদিস';m.onchange=function(){t.group=m.value};s.appendChild(m)}
 Object.keys(L).forEach(function(k){var n=document.createElement('input');n.placeholder=L[k];n.value=t[k]||'';n.dir='auto';n.oninput=function(){t[k]=n.value};s.appendChild(n)});
 btn(s,'↑ উপরে',function(){if(i){d.splice(i-1,0,d.splice(i,1)[0]);draw()}});btn(s,'বাতিল করুন',function(){if(confirm('বাদ দেবেন?')){d.splice(i,1);draw()}});list.appendChild(s)})}
-btn(root,'+ নতুন যোগ করুন',function(){d.push({});draw()});
+btn(root,'+ নতুন যোগ করুন',function(){d.push({});draw();list.lastChild.scrollIntoView()});
 btn(root,file+' নামান',function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['window.'+key+'='+JSON.stringify(d,null,1)+';\n'],{type:'text/javascript'}));a.download=file;a.click()},'main');draw()}
 editor('teachers','TEACHERS','teachers.js',{name_bn:'নাম (বাংলা)',book_bn:'কিতাব (বাংলা)',name_en:'Name (English)',book_en:'Book (English)',name_ar:'الاسم',book_ar:'الكتاب',contact:'যোগাযোগ: ফোন বা লিংক (ঐচ্ছিক)'});
 editor('travel','TRAVEL','travel.js',{place_bn:'জায়গার নাম (বাংলা)',note_bn:'সাল বা ছোট বিবরণ (বাংলা)',place_en:'Place (English)',note_en:'Note (English)',place_ar:'المكان',note_ar:'ملاحظة'});
