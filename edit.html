@@ -1,0 +1,134 @@
+<!DOCTYPE html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>তালিকা সম্পাদনা</title>
+<style>*{box-sizing:border-box}body{font-family:system-ui,sans-serif;max-width:640px;margin:auto;padding:12px;background:#f6f8f7}fieldset{background:#fff;border:1px solid #cdd;border-radius:12px;margin:0 0 12px}input{width:100%;font:inherit;padding:8px;margin:3px 0}button{font:inherit;padding:8px 14px;margin:4px 4px 0 0;border-radius:8px;border:1px solid #17767c;background:#fff}.main{background:#17767c;color:#fff;width:100%;padding:12px}</style></head><body>
+<h2>তালিকা সম্পাদনা</h2><p>পরিবর্তন শেষে সেই অংশের নামানোর বোতামে চাপ দিন, তারপর ফাইলটি GitHub-এ আপলোড করুন।</p>
+<h3>উস্তাদবৃন্দ</h3><div id="teachers"></div><h3>ভ্রমণ</h3><div id="travel"></div>
+<script>window.TEACHERS=[
+ {
+  "book_bn": "বোখারী শরীফ ১ম ও তিরমিযী শরীফ ১ম",
+  "book_en": "Sahih al-Bukhari vol. 1 and Jami at-Tirmidhi vol. 1",
+  "book_ar": "صحيح البخاري ١ وجامع الترمذي ١",
+  "name_bn": "আল্লামা শেখ আহমদ দা.বা.",
+  "name_en": "Allama Sheikh Ahmad",
+  "name_ar": "العلامة الشيخ أحمد حفظه الله",
+  "contact": ""
+ },
+ {
+  "book_bn": "বোখারী শরীফ ২য়",
+  "book_en": "Sahih al-Bukhari vol. 2",
+  "book_ar": "صحيح البخاري ٢",
+  "name_bn": "আল্লামা শোয়াইব জমিরী দা.বা.",
+  "name_en": "Allama Shoaib Zamiri",
+  "name_ar": "العلامة شعيب الضميري حفظه الله",
+  "contact": ""
+ },
+ {
+  "book_bn": "মুসলিম শরীফ ১ম",
+  "book_en": "Sahih Muslim vol. 1",
+  "book_ar": "صحيح مسلم ١",
+  "name_bn": "আল্লামা কেফায়াতুল্লাহ দা.বা.",
+  "name_en": "Allama Kefayatullah",
+  "name_ar": "العلامة كفاية الله حفظه الله",
+  "contact": ""
+ },
+ {
+  "book_bn": "মুসলিম শরীফ ২য়",
+  "book_en": "Sahih Muslim vol. 2",
+  "book_ar": "صحيح مسلم ٢",
+  "name_bn": "আল্লামা উমর কাসেমী দা.বা.",
+  "name_en": "Allama Umar Qasemi",
+  "name_ar": "العلامة عمر القاسمي حفظه الله",
+  "contact": ""
+ },
+ {
+  "book_bn": "তিরমিযী শরীফ ২য়",
+  "book_en": "Jami at-Tirmidhi vol. 2",
+  "book_ar": "جامع الترمذي ٢",
+  "name_bn": "আল্লামা দিদার আহমদ কাসেমী দা.বা.",
+  "name_en": "Allama Didar Ahmad Qasemi",
+  "name_ar": "العلامة ديدار أحمد القاسمي حفظه الله",
+  "contact": ""
+ },
+ {
+  "book_bn": "আবু দাউদ শরীফ ১ম",
+  "book_en": "Sunan Abi Dawud vol. 1",
+  "book_ar": "سنن أبي داود ١",
+  "name_bn": "আল্লামা কবীর আহমদ দা.বা.",
+  "name_en": "Allama Kabir Ahmad",
+  "name_ar": "العلامة كبير أحمد حفظه الله",
+  "contact": ""
+ },
+ {
+  "book_bn": "আবু দাউদ শরীফ ২য়",
+  "book_en": "Sunan Abi Dawud vol. 2",
+  "book_ar": "سنن أبي داود ٢",
+  "name_bn": "আল্লামা ফোরকান আহমদ দা.বা.",
+  "name_en": "Allama Forkan Ahmad",
+  "name_ar": "العلامة فرقان أحمد حفظه الله",
+  "contact": ""
+ },
+ {
+  "book_bn": "নাসাঈ শরীফ (পূর্ণ)",
+  "book_en": "Sunan an-Nasai (complete)",
+  "book_ar": "سنن النسائي (كاملًا)",
+  "name_bn": "আল্লামা জসিম উদ্দীন দা.বা.",
+  "name_en": "Allama Jasim Uddin",
+  "name_ar": "العلامة جسيم الدين حفظه الله",
+  "contact": ""
+ },
+ {
+  "book_bn": "ইবনে মাজাহ (পূর্ণ)",
+  "book_en": "Sunan Ibn Majah (complete)",
+  "book_ar": "سنن ابن ماجه (كاملًا)",
+  "name_bn": "আল্লামা খলীল আহমদ কুরাইশী দা.বা.",
+  "name_en": "Allama Khalil Ahmad Quraishi",
+  "name_ar": "العلامة خليل أحمد القريشي حفظه الله",
+  "contact": ""
+ },
+ {
+  "book_bn": "ত্বহাবী শরীফ (পূর্ণ)",
+  "book_en": "Sharh Ma'ani al-Athar, at-Tahawi (complete)",
+  "book_ar": "شرح معاني الآثار للطحاوي (كاملًا)",
+  "name_bn": "আল্লামা আশরাফ আলী নিজামপুরী দা.বা.",
+  "name_en": "Allama Ashraf Ali Nizampuri",
+  "name_ar": "العلامة أشرف علي النظامفوري حفظه الله",
+  "contact": ""
+ },
+ {
+  "book_bn": "মুয়াত্তা ইমাম মালেক",
+  "book_en": "Muwatta of Imam Malik",
+  "book_ar": "موطأ الإمام مالك",
+  "name_bn": "আল্লামা নূরুল আবছার আযহারী দা.বা.",
+  "name_en": "Allama Nurul Absar Azhari",
+  "name_ar": "العلامة نور الأبصار الأزهري حفظه الله",
+  "contact": ""
+ },
+ {
+  "book_bn": "শামায়েলে তিরমিযী",
+  "book_en": "Shamail at-Tirmidhi",
+  "book_ar": "الشمائل المحمدية للترمذي",
+  "name_bn": "আল্লামা হুমায়ূন কবীর দা.বা.",
+  "name_en": "Allama Humayun Kabir",
+  "name_ar": "العلامة همايون كبير حفظه الله",
+  "contact": ""
+ },
+ {
+  "book_bn": "মুয়াত্তা ইমাম মুহাম্মাদ",
+  "book_en": "Muwatta of Imam Muhammad",
+  "book_ar": "موطأ الإمام محمد",
+  "name_bn": "আল্লামা মাহবুবুল আলম দা.বা.",
+  "name_en": "Allama Mahbubul Alam",
+  "name_ar": "العلامة محبوب العالم حفظه الله",
+  "contact": ""
+ }
+];
+</script><script src="teachers.js"></script><script>window.TRAVEL=[];</script><script src="travel.js"></script><script>
+function editor(id,key,file,L){var d=(window[key]||[]).slice(),root=document.getElementById(id),list=document.createElement('div');root.appendChild(list);
+function btn(p,x,fn,c){var e=document.createElement('button');e.textContent=x;e.onclick=fn;if(c)e.className=c;p.appendChild(e)}
+function draw(){list.textContent='';d.forEach(function(t,i){var s=document.createElement('fieldset'),g=document.createElement('legend');g.textContent=i+1;s.appendChild(g);
+Object.keys(L).forEach(function(k){var n=document.createElement('input');n.placeholder=L[k];n.value=t[k]||'';n.dir='auto';n.oninput=function(){t[k]=n.value};s.appendChild(n)});
+btn(s,'↑ উপরে',function(){if(i){d.splice(i-1,0,d.splice(i,1)[0]);draw()}});btn(s,'বাতিল করুন',function(){if(confirm('বাদ দেবেন?')){d.splice(i,1);draw()}});list.appendChild(s)})}
+btn(root,'+ নতুন যোগ করুন',function(){d.push({});draw()});
+btn(root,file+' নামান',function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['window.'+key+'='+JSON.stringify(d,null,1)+';\n'],{type:'text/javascript'}));a.download=file;a.click()},'main');draw()}
+editor('teachers','TEACHERS','teachers.js',{name_bn:'নাম (বাংলা)',book_bn:'কিতাব (বাংলা)',name_en:'Name (English)',book_en:'Book (English)',name_ar:'الاسم',book_ar:'الكتاب',contact:'যোগাযোগ: ফোন বা লিংক (ঐচ্ছিক)'});
+editor('travel','TRAVEL','travel.js',{place_bn:'জায়গার নাম (বাংলা)',note_bn:'সাল বা ছোট বিবরণ (বাংলা)',place_en:'Place (English)',note_en:'Note (English)',place_ar:'المكان',note_ar:'ملاحظة'});
+</script></body></html>
