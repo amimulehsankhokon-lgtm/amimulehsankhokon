@@ -4,35 +4,909 @@
 <h3>উস্তাদবৃন্দ</h3><div id="teachers"></div><h3>ভ্রমণ</h3><div id="travel"></div>
 <script>window.TEACHERS=[
  {
-  "book_bn": "বোখারী শরীফ ১ম ও তিরমিযী শরীফ ১ম",
-  "book_en": "Sahih al-Bukhari vol. 1 and Jami at-Tirmidhi vol. 1",
-  "book_ar": "صحيح البخاري ١ وجامع الترمذي ١",
-  "name_bn": "আল্লামা শেখ আহমদ দা.বা.",
+  "group": "ইয়াজদহম",
+  "book_bn": "উর্দূ কায়েদা",
+  "book_en": "Urdu Qaida",
+  "book_ar": "القاعدة الأردية",
+  "name_bn": "হাফেজ মাওলানা জনাব আলী সাহেব",
+  "name_en": "Hafiz Maulana Janab Ali",
+  "name_ar": "الحافظ المولوي جناب علي",
+  "contact": ""
+ },
+ {
+  "group": "ইয়াজদহম",
+  "book_bn": "উর্দূ পহেলি",
+  "book_en": "Urdu Paheli (first reader)",
+  "book_ar": "الكتاب الأردي الأول",
+  "name_bn": "মাওলানা আলী হাসান সাহেব",
+  "name_en": "Maulana Ali Hasan",
+  "name_ar": "المولوي علي حسن",
+  "contact": ""
+ },
+ {
+  "group": "ইয়াজদহম",
+  "book_bn": "উর্দু দোসরী",
+  "book_en": "Urdu Dosri (second reader)",
+  "book_ar": "الكتاب الأردي الثاني",
+  "name_bn": "মাওলানা আলী হাসান সাহেব",
+  "name_en": "Maulana Ali Hasan",
+  "name_ar": "المولوي علي حسن",
+  "contact": ""
+ },
+ {
+  "group": "ইয়াজদহম",
+  "book_bn": "তালিমুল ইসলাম ১ম",
+  "book_en": "Talimul Islam 1",
+  "book_ar": "تعليم الإسلام ١",
+  "name_bn": "হাফেজ মাওলানা জনাব আলী সাহেব",
+  "name_en": "Hafiz Maulana Janab Ali",
+  "name_ar": "الحافظ المولوي جناب علي",
+  "contact": ""
+ },
+ {
+  "group": "ইয়াজদহম",
+  "book_bn": "তালিমুল ইসলাম ২য়",
+  "book_en": "Talimul Islam 2",
+  "book_ar": "تعليم الإسلام ٢",
+  "name_bn": "মাওলানা আলী হাসান সাহেব",
+  "name_en": "Maulana Ali Hasan",
+  "name_ar": "المولوي علي حسن",
+  "contact": ""
+ },
+ {
+  "group": "ইয়াজদহম",
+  "book_bn": "তা’লীমুল ইসলাম ৩য়",
+  "book_en": "Talimul Islam 3",
+  "book_ar": "تعليم الإسلام ٣",
+  "name_bn": "মাওলানা আলী হাসান সাহেব",
+  "name_en": "Maulana Ali Hasan",
+  "name_ar": "المولوي علي حسن",
+  "contact": ""
+ },
+ {
+  "group": "ইয়াজদহম",
+  "book_bn": "রাহে নাজাত",
+  "book_en": "Rah-e-Najat",
+  "book_ar": "راه نجات",
+  "name_bn": "মাওলানা আলী হাসান সাহেব",
+  "name_en": "Maulana Ali Hasan",
+  "name_ar": "المولوي علي حسن",
+  "contact": ""
+ },
+ {
+  "group": "ইয়াজদহম",
+  "book_bn": "গুলজারে সুন্নাত",
+  "book_en": "Gulzar-e-Sunnat",
+  "book_ar": "گلزار سنت",
+  "name_bn": "মাওলানা আলী হাসান সাহেব",
+  "name_en": "Maulana Ali Hasan",
+  "name_ar": "المولوي علي حسن",
+  "contact": ""
+ },
+ {
+  "group": "দহম",
+  "book_bn": "তাইসিরুল মুবতাদি",
+  "book_en": "Taysir al-Mubtadi",
+  "book_ar": "تيسير المبتدي",
+  "name_bn": "মাওলানা আলী হাসান সাহেব",
+  "name_en": "Maulana Ali Hasan",
+  "name_ar": "المولوي علي حسن",
+  "contact": ""
+ },
+ {
+  "group": "দহম",
+  "book_bn": "ফার্সি পহেলি",
+  "book_en": "Farsi Paheli (first Persian reader)",
+  "book_ar": "الكتاب الفارسي الأول",
+  "name_bn": "মুফতি আব্দুল মুমিন সাহেব",
+  "name_en": "Mufti Abdul Mumin",
+  "name_ar": "المفتي عبد المؤمن",
+  "contact": ""
+ },
+ {
+  "group": "দহম",
+  "book_bn": "হেকায়েতে লতিফ",
+  "book_en": "Hikayat-e-Latif",
+  "book_ar": "حكايات لطيف",
+  "name_bn": "মুফতি যোবায়ের আহমদ সাহেব",
+  "name_en": "Mufti Zubair Ahmad",
+  "name_ar": "المفتي زبير أحمد",
+  "contact": ""
+ },
+ {
+  "group": "দহম",
+  "book_bn": "চেহেল সবক",
+  "book_en": "Chehel Sabaq",
+  "book_ar": "چهل سبق",
+  "name_bn": "মাওলানা আলী হাসান সাহেব",
+  "name_en": "Maulana Ali Hasan",
+  "name_ar": "المولوي علي حسن",
+  "contact": ""
+ },
+ {
+  "group": "দহম",
+  "book_bn": "তালিমুল ইসলাম ৪র্থ",
+  "book_en": "Talimul Islam 4",
+  "book_ar": "تعليم الإسلام ٤",
+  "name_bn": "হাফেজ মাওলানা শোয়াইব আহমদ সাহেব",
+  "name_en": "Hafiz Maulana Shoaib Ahmad",
+  "name_ar": "الحافظ المولوي شعيب أحمد",
+  "contact": ""
+ },
+ {
+  "group": "দহম",
+  "book_bn": "উর্দূ তেসরি",
+  "book_en": "Urdu Tesri (third reader)",
+  "book_ar": "الكتاب الأردي الثالث",
+  "name_bn": "মুফতি যোবায়ের আহমদ সাহেব",
+  "name_en": "Mufti Zubair Ahmad",
+  "name_ar": "المفتي زبير أحمد",
+  "contact": ""
+ },
+ {
+  "group": "দহম",
+  "book_bn": "এসো আরবী শিখি",
+  "book_en": "Learn Arabic (Esho Arabi Shikhi)",
+  "book_ar": "تعلّم العربية",
+  "name_bn": "মুফতি আব্দুল মুমিন সাহেব",
+  "name_en": "Mufti Abdul Mumin",
+  "name_ar": "المفتي عبد المؤمن",
+  "contact": ""
+ },
+ {
+  "group": "দহম",
+  "book_bn": "মাসদার ফিউজ",
+  "book_en": "Masdar Fuyuz",
+  "book_ar": "مصدر فيوض",
+  "name_bn": "মাওলানা আলী হাসান সাহেব",
+  "name_en": "Maulana Ali Hasan",
+  "name_ar": "المولوي علي حسن",
+  "contact": ""
+ },
+ {
+  "group": "দহম",
+  "book_bn": "বেহেশতি জেওর",
+  "book_en": "Bahishti Zewar",
+  "book_ar": "بهشتي زيور",
+  "name_bn": "মুফতি আব্দুস সালাম সাহেব",
+  "name_en": "Mufti Abdus Salam",
+  "name_ar": "المفتي عبد السلام",
+  "contact": ""
+ },
+ {
+  "group": "দহম",
+  "book_bn": "নুজহাতুল ক্বারি",
+  "book_en": "Nuzhat al-Qari",
+  "book_ar": "نزهة القارئ",
+  "name_bn": "মাওলানা আনোয়ার হোসাইন সাহেব",
+  "name_en": "Maulana Anwar Hossain",
+  "name_ar": "المولوي أنور حسين",
+  "contact": ""
+ },
+ {
+  "group": "দহম",
+  "book_bn": "কারীমা",
+  "book_en": "Karima",
+  "book_ar": "كريما",
+  "name_bn": "মাওলানা আলী হাসান সাহেব",
+  "name_en": "Maulana Ali Hasan",
+  "name_ar": "المولوي علي حسن",
+  "contact": ""
+ },
+ {
+  "group": "মিজান",
+  "book_bn": "মীযান ও মুনশাইব",
+  "book_en": "Mizan wa Munshaib",
+  "book_ar": "الميزان والمنشعب",
+  "name_bn": "মাওলানা আলী হাসান সাহেব",
+  "name_en": "Maulana Ali Hasan",
+  "name_ar": "المولوي علي حسن",
+  "contact": ""
+ },
+ {
+  "group": "মিজান",
+  "book_bn": "সফওয়াতুল মাসাদির",
+  "book_en": "Safwat al-Masadir",
+  "book_ar": "صفوة المصادر",
+  "name_bn": "মাওলানা আলী হাসান সাহেব",
+  "name_en": "Maulana Ali Hasan",
+  "name_ar": "المولوي علي حسن",
+  "contact": ""
+ },
+ {
+  "group": "মিজান",
+  "book_bn": "বাকুরাতুল আদব",
+  "book_en": "Bakurat al-Adab",
+  "book_ar": "باكورة الأدب",
+  "name_bn": "মুফতি আব্দুস সালাম সাহেব",
+  "name_en": "Mufti Abdus Salam",
+  "name_ar": "المفتي عبد السلام",
+  "contact": ""
+ },
+ {
+  "group": "মিজান",
+  "book_bn": "তারীখুল ইসলাম",
+  "book_en": "Tarikh al-Islam",
+  "book_ar": "تاريخ الإسلام",
+  "name_bn": "মুফতি যোবায়ের আহমদ সাহেব",
+  "name_en": "Mufti Zubair Ahmad",
+  "name_ar": "المفتي زبير أحمد",
+  "contact": ""
+ },
+ {
+  "group": "মিজান",
+  "book_bn": "পান্দে নামা",
+  "book_en": "Pand Nama",
+  "book_ar": "پند نامه",
+  "name_bn": "মাওলানা আলী হাসান সাহেব",
+  "name_en": "Maulana Ali Hasan",
+  "name_ar": "المولوي علي حسن",
+  "contact": ""
+ },
+ {
+  "group": "মিজান",
+  "book_bn": "বেহেশ্‌তি গাওহার",
+  "book_en": "Bahishti Gauhar",
+  "book_ar": "بهشتي گوهر",
+  "name_bn": "মুফতি মাহফুজুর রহমান সাহেব",
+  "name_en": "Mufti Mahfuzur Rahman",
+  "name_ar": "المفتي محفوظ الرحمن",
+  "contact": ""
+ },
+ {
+  "group": "নাহবেমীর",
+  "book_bn": "নাহবেমীর",
+  "book_en": "Nahw Mir",
+  "book_ar": "نحو مير",
+  "name_bn": "মুফতি মাহবুবুর রহমান সাহেব",
+  "name_en": "Mufti Mahbubur Rahman",
+  "name_ar": "المفتي محبوب الرحمن",
+  "contact": ""
+ },
+ {
+  "group": "নাহবেমীর",
+  "book_bn": "পাঞ্জেগঞ্জ",
+  "book_en": "Panj Ganj",
+  "book_ar": "پنج گنج",
+  "name_bn": "মুফতি আব্দুস সালাম সাহেব",
+  "name_en": "Mufti Abdus Salam",
+  "name_ar": "المفتي عبد السلام",
+  "contact": ""
+ },
+ {
+  "group": "নাহবেমীর",
+  "book_bn": "শরহে মিয়াতে আ'মেল",
+  "book_en": "Sharh Miat Amil",
+  "book_ar": "شرح مائة عامل",
+  "name_bn": "মুফতি মাহবুবুর রহমান সাহেব",
+  "name_en": "Mufti Mahbubur Rahman",
+  "name_ar": "المفتي محبوب الرحمن",
+  "contact": ""
+ },
+ {
+  "group": "নাহবেমীর",
+  "book_bn": "রওযাতুল আদব",
+  "book_en": "Rawdat al-Adab",
+  "book_ar": "روضة الأدب",
+  "name_bn": "মুফতি মাহবুবুর রহমান সাহেব",
+  "name_en": "Mufti Mahbubur Rahman",
+  "name_ar": "المفتي محبوب الرحمن",
+  "contact": ""
+ },
+ {
+  "group": "নাহবেমীর",
+  "book_bn": "সীরাতে খাতিমুল আম্বিয়া",
+  "book_en": "Sirat Khatim al-Anbiya",
+  "book_ar": "سيرة خاتم الأنبياء",
+  "name_bn": "মুফতি আব্দুল মুমিন সাহেব",
+  "name_en": "Mufti Abdul Mumin",
+  "name_ar": "المفتي عبد المؤمن",
+  "contact": ""
+ },
+ {
+  "group": "নাহবেমীর",
+  "book_bn": "মা-লা-বুদ্দা মিনহু",
+  "book_en": "Ma La Budda Minhu",
+  "book_ar": "ما لا بد منه",
+  "name_bn": "মাওলানা আলী হাসান সাহেব",
+  "name_en": "Maulana Ali Hasan",
+  "name_ar": "المولوي علي حسن",
+  "contact": ""
+ },
+ {
+  "group": "নাহবেমীর",
+  "book_bn": "গুলিস্তা",
+  "book_en": "Gulistan",
+  "book_ar": "گلستان",
+  "name_bn": "মুফতি মাহফুজুর রহমান সাহেব",
+  "name_en": "Mufti Mahfuzur Rahman",
+  "name_ar": "المفتي محفوظ الرحمن",
+  "contact": ""
+ },
+ {
+  "group": "হেদায়াতুন্নাহু",
+  "book_bn": "হেদায়াতুন নাহু",
+  "book_en": "Hidayat al-Nahw",
+  "book_ar": "هداية النحو",
+  "name_bn": "মাওলানা আলী হাসান সাহেব",
+  "name_en": "Maulana Ali Hasan",
+  "name_ar": "المولوي علي حسن",
+  "contact": ""
+ },
+ {
+  "group": "হেদায়াতুন্নাহু",
+  "book_bn": "ইলমুছ ছীগাহ্‌",
+  "book_en": "Ilm al-Sighah",
+  "book_ar": "علم الصيغة",
+  "name_bn": "মুফতি মাহফুজুর রহমান সাহেব",
+  "name_en": "Mufti Mahfuzur Rahman",
+  "name_ar": "المفتي محفوظ الرحمن",
+  "contact": ""
+ },
+ {
+  "group": "হেদায়াতুন্নাহু",
+  "book_bn": "নূরুল ঈযাহ",
+  "book_en": "Nur al-Idah",
+  "book_ar": "نور الإيضاح",
+  "name_bn": "মুফতি মাহবুবুর রহমান সাহেব",
+  "name_en": "Mufti Mahbubur Rahman",
+  "name_ar": "المفتي محبوب الرحمن",
+  "contact": ""
+ },
+ {
+  "group": "হেদায়াতুন্নাহু",
+  "book_bn": "তাইসীরুল মানতেক",
+  "book_en": "Taysir al-Mantiq",
+  "book_ar": "تيسير المنطق",
+  "name_bn": "মুফতি আনসারুল ইসলাম সাহেব",
+  "name_en": "Mufti Ansarul Islam",
+  "name_ar": "المفتي أنصار الإسلام",
+  "contact": ""
+ },
+ {
+  "group": "হেদায়াতুন্নাহু",
+  "book_bn": "খেলাফতে রাশেদা",
+  "book_en": "Khilafat-e-Rashida",
+  "book_ar": "الخلافة الراشدة",
+  "name_bn": "মুফতি আনসারুল ইসলাম সাহেব",
+  "name_en": "Mufti Ansarul Islam",
+  "name_ar": "المفتي أنصار الإسلام",
+  "contact": ""
+ },
+ {
+  "group": "হেদায়াতুন্নাহু",
+  "book_bn": "বোস্তা",
+  "book_en": "Bustan",
+  "book_ar": "بوستان",
+  "name_bn": "মুফতি যোবায়ের আহমদ সাহেব",
+  "name_en": "Mufti Zubair Ahmad",
+  "name_ar": "المفتي زبير أحمد",
+  "contact": ""
+ },
+ {
+  "group": "হেদায়াতুন্নাহু",
+  "book_bn": "মুফিদুত্তালিবীন",
+  "book_en": "Mufid al-Talibin",
+  "book_ar": "مفيد الطالبين",
+  "name_bn": "মুফতি আনসারুল ইসলাম সাহেব",
+  "name_en": "Mufti Ansarul Islam",
+  "name_ar": "المفتي أنصار الإسلام",
+  "contact": ""
+ },
+ {
+  "group": "হেদায়াতুন্নাহু",
+  "book_bn": "যাতুত্তালেবিন",
+  "book_en": "Zad al-Talibin",
+  "book_ar": "زاد الطالبين",
+  "name_bn": "মাওলানা আলী হাসান সাহেব",
+  "name_en": "Maulana Ali Hasan",
+  "name_ar": "المولوي علي حسن",
+  "contact": ""
+ },
+ {
+  "group": "কাফিয়া",
+  "book_bn": "কাফিয়া",
+  "book_en": "Al-Kafiyah",
+  "book_ar": "الكافية",
+  "name_bn": "মুফতি মাহফুজুর রহমান সাহেব",
+  "name_en": "Mufti Mahfuzur Rahman",
+  "name_ar": "المفتي محفوظ الرحمن",
+  "contact": ""
+ },
+ {
+  "group": "কাফিয়া",
+  "book_bn": "কুদূরী",
+  "book_en": "Al-Quduri",
+  "book_ar": "مختصر القدوري",
+  "name_bn": "মুফতি আনসারুল ইসলাম সাহেব",
+  "name_en": "Mufti Ansarul Islam",
+  "name_ar": "المفتي أنصار الإسلام",
+  "contact": ""
+ },
+ {
+  "group": "কাফিয়া",
+  "book_bn": "মিরকাত",
+  "book_en": "Al-Mirqat",
+  "book_ar": "المرقاة",
+  "name_bn": "মুফতি যোবায়ের আহমদ সাহেব",
+  "name_en": "Mufti Zubair Ahmad",
+  "name_ar": "المفتي زبير أحمد",
+  "contact": ""
+ },
+ {
+  "group": "কাফিয়া",
+  "book_bn": "নাফহাতুল ইয়ামান",
+  "book_en": "Nafhat al-Yaman",
+  "book_ar": "نفحة اليمن",
+  "name_bn": "মাওলানা আলী হাসান সাহেব",
+  "name_en": "Maulana Ali Hasan",
+  "name_ar": "المولوي علي حسن",
+  "contact": ""
+ },
+ {
+  "group": "কাফিয়া",
+  "book_bn": "ফুসুলে আকবরি",
+  "book_en": "Fusul-e-Akbari",
+  "book_ar": "فصول أكبري",
+  "name_bn": "মুফতি মাহবুবুর রহমান সাহেব",
+  "name_en": "Mufti Mahbubur Rahman",
+  "name_ar": "المفتي محبوب الرحمن",
+  "contact": ""
+ },
+ {
+  "group": "কাফিয়া",
+  "book_bn": "ফয়জুল কালাম",
+  "book_en": "Fayd al-Kalam",
+  "book_ar": "فيض الكلام",
+  "name_bn": "মুফতি আব্দুল মুমিন সাহেব",
+  "name_en": "Mufti Abdul Mumin",
+  "name_ar": "المفتي عبد المؤمن",
+  "contact": ""
+ },
+ {
+  "group": "কাফিয়া",
+  "book_bn": "কুরআন তরজমা",
+  "book_en": "Quran translation",
+  "book_ar": "ترجمة القرآن",
+  "name_bn": "মুফতি মাহবুবুর রহমান সাহেব",
+  "name_en": "Mufti Mahbubur Rahman",
+  "name_ar": "المفتي محبوب الرحمن",
+  "contact": ""
+ },
+ {
+  "group": "কাফিয়া",
+  "book_bn": "সংক্ষিপ্ত সিরাজী",
+  "book_en": "Al-Sirajiyyah (abridged)",
+  "book_ar": "السراجية (مختصر)",
+  "name_bn": "মুফতি মাহবুবুর রহমান সাহেব",
+  "name_en": "Mufti Mahbubur Rahman",
+  "name_ar": "المفتي محبوب الرحمن",
+  "contact": ""
+ },
+ {
+  "group": "কাফিয়া",
+  "book_bn": "আত তরিকু ইলাল ইনশা",
+  "book_en": "Al-Tariq ila al-Insha",
+  "book_ar": "الطريق إلى الإنشاء",
+  "name_bn": "মুফতি মাহবুবুর রহমান সাহেব",
+  "name_en": "Mufti Mahbubur Rahman",
+  "name_ar": "المفتي محبوب الرحمن",
+  "contact": ""
+ },
+ {
+  "group": "কাফিয়া",
+  "book_bn": "তা'লীমুল মুতাল্লীম",
+  "book_en": "Talim al-Mutaallim",
+  "book_ar": "تعليم المتعلم",
+  "name_bn": "মুফতি আব্দুস সালাম সাহেব",
+  "name_en": "Mufti Abdus Salam",
+  "name_ar": "المفتي عبد السلام",
+  "contact": ""
+ },
+ {
+  "group": "শরহে জামি",
+  "book_bn": "শরহে জামি বহসে ইসম",
+  "book_en": "Sharh Jami (noun)",
+  "book_ar": "شرح الجامي (بحث الاسم)",
+  "name_bn": "মুফতি মাহফুজুর রহমান সাহেব",
+  "name_en": "Mufti Mahfuzur Rahman",
+  "name_ar": "المفتي محفوظ الرحمن",
+  "contact": ""
+ },
+ {
+  "group": "শরহে জামি",
+  "book_bn": "শরহে জামি বহসে ফেয়েল",
+  "book_en": "Sharh Jami (verb)",
+  "book_ar": "شرح الجامي (بحث الفعل)",
+  "name_bn": "মুফতি আনসারুল ইসলাম সাহেব",
+  "name_en": "Mufti Ansarul Islam",
+  "name_ar": "المفتي أنصار الإسلام",
+  "contact": ""
+ },
+ {
+  "group": "শরহে জামি",
+  "book_bn": "কানজুদ দাকায়েক",
+  "book_en": "Kanz al-Daqaiq",
+  "book_ar": "كنز الدقائق",
+  "name_bn": "মুফতি আব্দুস সালাম সাহেব",
+  "name_en": "Mufti Abdus Salam",
+  "name_ar": "المفتي عبد السلام",
+  "contact": ""
+ },
+ {
+  "group": "শরহে জামি",
+  "book_bn": "উসুলুশ শাশি কিতাবুল্লাহ",
+  "book_en": "Usul al-Shashi (the Book of Allah)",
+  "book_ar": "أصول الشاشي (كتاب الله)",
+  "name_bn": "মাওলানা আলী হাসান সাহেব",
+  "name_en": "Maulana Ali Hasan",
+  "name_ar": "المولوي علي حسن",
+  "contact": ""
+ },
+ {
+  "group": "শরহে জামি",
+  "book_bn": "উসুলুশ সুন্নাহ",
+  "book_en": "Usul al-Sunnah",
+  "book_ar": "أصول السنة",
+  "name_bn": "মুফতি মাহবুবুর রহমান সাহেব",
+  "name_en": "Mufti Mahbubur Rahman",
+  "name_ar": "المفتي محبوب الرحمن",
+  "contact": ""
+ },
+ {
+  "group": "শরহে জামি",
+  "book_bn": "শরহে তাহজীব",
+  "book_en": "Sharh al-Tahdhib",
+  "book_ar": "شرح التهذيب",
+  "name_bn": "মুফতি যোবায়ের আহমদ সাহেব",
+  "name_en": "Mufti Zubair Ahmad",
+  "name_ar": "المفتي زبير أحمد",
+  "contact": ""
+ },
+ {
+  "group": "শরহে বেকায়া",
+  "book_bn": "শরহে বেকায়া ১ম",
+  "book_en": "Sharh al-Wiqayah 1",
+  "book_ar": "شرح الوقاية ١",
+  "name_bn": "মাওলানা মিনহাজ সাহেব",
+  "name_en": "Maulana Minhaj",
+  "name_ar": "المولوي منهاج",
+  "contact": ""
+ },
+ {
+  "group": "শরহে বেকায়া",
+  "book_bn": "শরহে বেকায়া ২য়",
+  "book_en": "Sharh al-Wiqayah 2",
+  "book_ar": "شرح الوقاية ٢",
+  "name_bn": "মাওলানা মিনহাজ সাহেব",
+  "name_en": "Maulana Minhaj",
+  "name_ar": "المولوي منهاج",
+  "contact": ""
+ },
+ {
+  "group": "শরহে বেকায়া",
+  "book_bn": "নুরুল অনওয়ার কিতাবুল্লাহ",
+  "book_en": "Nur al-Anwar (the Book of Allah)",
+  "book_ar": "نور الأنوار (كتاب الله)",
+  "name_bn": "মুফতি হুসাইন সাহেব",
+  "name_en": "Mufti Hussain",
+  "name_ar": "المفتي حسين",
+  "contact": ""
+ },
+ {
+  "group": "শরহে বেকায়া",
+  "book_bn": "কুরআন তরজমা",
+  "book_en": "Quran translation",
+  "book_ar": "ترجمة القرآن",
+  "name_bn": "মুফতি মাসউদ আহমদ সাহেব",
+  "name_en": "Mufti Masud Ahmad",
+  "name_ar": "المفتي مسعود أحمد",
+  "contact": ""
+ },
+ {
+  "group": "শরহে বেকায়া",
+  "book_bn": "মুখতাসারুল মায়ানী",
+  "book_en": "Mukhtasar al-Maani",
+  "book_ar": "مختصر المعاني",
+  "name_bn": "মুফতি আবু বকর সাহেব",
+  "name_en": "Mufti Abu Bakr",
+  "name_ar": "المفتي أبو بكر",
+  "contact": ""
+ },
+ {
+  "group": "শরহে বেকায়া",
+  "book_bn": "মাকামাতে হারীরি",
+  "book_en": "Maqamat al-Hariri",
+  "book_ar": "مقامات الحريري",
+  "name_bn": "মুফতি হাসসান মাহমুদ সাহেব",
+  "name_en": "Mufti Hassan Mahmud",
+  "name_ar": "المفتي حسان محمود",
+  "contact": ""
+ },
+ {
+  "group": "শরহে বেকায়া",
+  "book_bn": "সিরাজী",
+  "book_en": "Al-Sirajiyyah",
+  "book_ar": "السراجية",
+  "name_bn": "মুফতি ইকবাল হুসাইন কাসেমী",
+  "name_en": "Mufti Iqbal Hussain Qasemi",
+  "name_ar": "المفتي إقبال حسين القاسمي",
+  "contact": ""
+ },
+ {
+  "group": "শরহে বেকায়া",
+  "book_bn": "আত তরিকু ইলাল ইনশা ৩য়",
+  "book_en": "Al-Tariq ila al-Insha 3",
+  "book_ar": "الطريق إلى الإنشاء ٣",
+  "name_bn": "মুফতি আব্দুল্লাহ সালিম সাহেব",
+  "name_en": "Mufti Abdullah Salim",
+  "name_ar": "المفتي عبد الله سالم",
+  "contact": ""
+ },
+ {
+  "group": "জালালাইন",
+  "book_bn": "তাফসীরে জালালাইন ১ম",
+  "book_en": "Tafsir al-Jalalayn 1",
+  "book_ar": "تفسير الجلالين ١",
+  "name_bn": "মুফতি আবু বকর সাহেব",
+  "name_en": "Mufti Abu Bakr",
+  "name_ar": "المفتي أبو بكر",
+  "contact": ""
+ },
+ {
+  "group": "জালালাইন",
+  "book_bn": "তাফসীরে জালালাইন ২য়",
+  "book_en": "Tafsir al-Jalalayn 2",
+  "book_ar": "تفسير الجلالين ٢",
+  "name_bn": "মুফতি যোবায়ের সাঈদ কাসেমী সাহেব",
+  "name_en": "Mufti Zubair Sayeed Qasemi",
+  "name_ar": "المفتي زبير سعيد القاسمي",
+  "contact": ""
+ },
+ {
+  "group": "জালালাইন",
+  "book_bn": "নুরুল আনওয়ার সুন্নাহ, ইজমা ও কিয়াস",
+  "book_en": "Nur al-Anwar (Sunnah, Ijma and Qiyas)",
+  "book_ar": "نور الأنوار (السنة والإجماع والقياس)",
+  "name_bn": "মুফতি ফিরোজ আলম সাইফুল্লাহ সাহেব",
+  "name_en": "Mufti Firoz Alam Saifullah",
+  "name_ar": "المفتي فيروز عالم سيف الله",
+  "contact": ""
+ },
+ {
+  "group": "জালালাইন",
+  "book_bn": "হেদায়া ১ম",
+  "book_en": "Al-Hidayah 1",
+  "book_ar": "الهداية ١",
+  "name_bn": "মুফতি আব্দুল্লাহ আল মামুন কাসেমী",
+  "name_en": "Mufti Abdullah al-Mamun Qasemi",
+  "name_ar": "المفتي عبد الله المأمون القاسمي",
+  "contact": ""
+ },
+ {
+  "group": "জালালাইন",
+  "book_bn": "হেদায়া ২য়",
+  "book_en": "Al-Hidayah 2",
+  "book_ar": "الهداية ٢",
+  "name_bn": "মুফতি সাখাওয়াত হুসাইন কাসেমী",
+  "name_en": "Mufti Sakhawat Hussain Qasemi",
+  "name_ar": "المفتي سخاوت حسين القاسمي",
+  "contact": ""
+ },
+ {
+  "group": "জালালাইন",
+  "book_bn": "ফাউজুল কাবীর",
+  "book_en": "Al-Fawz al-Kabir",
+  "book_ar": "الفوز الكبير",
+  "name_bn": "মুফতি যোবায়ের আহমদ সাহেব",
+  "name_en": "Mufti Zubair Ahmad",
+  "name_ar": "المفتي زبير أحمد",
+  "contact": ""
+ },
+ {
+  "group": "জালালাইন",
+  "book_bn": "আকিদাতু ত্বহাবী",
+  "book_en": "Al-Aqidah al-Tahawiyyah",
+  "book_ar": "العقيدة الطحاوية",
+  "name_bn": "মুফতি যোবায়ের সাঈদ কাসেমী সাহেব",
+  "name_en": "Mufti Zubair Sayeed Qasemi",
+  "name_ar": "المفتي زبير سعيد القاسمي",
+  "contact": ""
+ },
+ {
+  "group": "জালালাইন",
+  "book_bn": "ইসলামী অর্থনীতি",
+  "book_en": "Islamic economics",
+  "book_ar": "الاقتصاد الإسلامي",
+  "name_bn": "মাওলানা মুহিউদ্দীন সাহেব",
+  "name_en": "Maulana Muhiuddin",
+  "name_ar": "المولوي محي الدين",
+  "contact": ""
+ },
+ {
+  "group": "জালালাইন",
+  "book_bn": "দেওয়ানে মুতানাব্বি",
+  "book_en": "Diwan al-Mutanabbi",
+  "book_ar": "ديوان المتنبي",
+  "name_bn": "মুফতি মুনির বীন সিরাজ সাহেব",
+  "name_en": "Mufti Munir bin Siraj",
+  "name_ar": "المفتي منير بن سراج",
+  "contact": ""
+ },
+ {
+  "group": "জালালাইন",
+  "book_bn": "মুসনাদে ইমাম আবু হানীফা",
+  "book_en": "Musnad Imam Abu Hanifah",
+  "book_ar": "مسند الإمام أبي حنيفة",
+  "name_bn": "মাওলানা মনির সাহেব",
+  "name_en": "Maulana Manir",
+  "name_ar": "المولوي منير",
+  "contact": ""
+ },
+ {
+  "group": "মিশকাত",
+  "book_bn": "তাফসীরে বায়যাবি",
+  "book_en": "Tafsir al-Baydawi",
+  "book_ar": "تفسير البيضاوي",
+  "name_bn": "মুফতি সাখাওয়াত হুসাইন কাসেমী",
+  "name_en": "Mufti Sakhawat Hussain Qasemi",
+  "name_ar": "المفتي سخاوت حسين القاسمي",
+  "contact": ""
+ },
+ {
+  "group": "মিশকাত",
+  "book_bn": "মিশকাত ১ম- (মুকদ্দমা)",
+  "book_en": "Mishkat 1 (Muqaddimah)",
+  "book_ar": "مشكاة المصابيح ١ (المقدمة)",
+  "name_bn": "মুফতি মুতাসিম বিল্লাহ রাহাত সাহেব",
+  "name_en": "Mufti Mutasim Billah Rahat",
+  "name_ar": "المفتي معتصم بالله راحت",
+  "contact": ""
+ },
+ {
+  "group": "মিশকাত",
+  "book_bn": "মিশকাত ১ম- (কিতাবুল ঈমান, আংশিক)",
+  "book_en": "Mishkat 1 (Book of Faith, part)",
+  "book_ar": "مشكاة المصابيح ١ (كتاب الإيمان، جزء)",
+  "name_bn": "মুফতি নূরুল আলম সাহেব",
+  "name_en": "Mufti Nurul Alam",
+  "name_ar": "المفتي نور العالم",
+  "contact": ""
+ },
+ {
+  "group": "মিশকাত",
+  "book_bn": "মিশকাত ১ম- (কিতাবুল ঈমান, আংশিক)",
+  "book_en": "Mishkat 1 (Book of Faith, part)",
+  "book_ar": "مشكاة المصابيح ١ (كتاب الإيمان، جزء)",
+  "name_bn": "মুফতি মিনহাজুল আবেদীন কাসেমী",
+  "name_en": "Mufti Minhajul Abedin Qasemi",
+  "name_ar": "المفتي منهاج العابدين القاسمي",
+  "contact": ""
+ },
+ {
+  "group": "মিশকাত",
+  "book_bn": "মিশকাত ১ম- (কিতাবুস সালাত থেকে শেষ পর্যন্ত)",
+  "book_en": "Mishkat 1 (from Book of Prayer to end)",
+  "book_ar": "مشكاة المصابيح ١ (من كتاب الصلاة إلى آخره)",
+  "name_bn": "মুফতি মোজাফ্ফর হোসেন সাহেব",
+  "name_en": "Mufti Mozaffar Hossain",
+  "name_ar": "المفتي مظفر حسين",
+  "contact": ""
+ },
+ {
+  "group": "মিশকাত",
+  "book_bn": "মিশকাত ২য় (শুরু থেকে সিফাতিল জান্নাত পর্যন্ত)",
+  "book_en": "Mishkat 2 (start to Description of Paradise)",
+  "book_ar": "مشكاة المصابيح ٢ (من أوله إلى صفة الجنة)",
+  "name_bn": "মুফতি আব্দুল মালেক সাহেব",
+  "name_en": "Mufti Abdul Malek",
+  "name_ar": "المفتي عبد المالك",
+  "contact": ""
+ },
+ {
+  "group": "মিশকাত",
+  "book_bn": "মিশকাত ২য় (সিফাতুল জান্নাত থেকে শেষ পর্যন্ত)",
+  "book_en": "Mishkat 2 (Description of Paradise to end)",
+  "book_ar": "مشكاة المصابيح ٢ (من صفة الجنة إلى آخره)",
+  "name_bn": "মুফতি মুতাসিম বিল্লাহ রাহাত সাহেব",
+  "name_en": "Mufti Mutasim Billah Rahat",
+  "name_ar": "المفتي معتصم بالله راحت",
+  "contact": ""
+ },
+ {
+  "group": "মিশকাত",
+  "book_bn": "শরহে আকায়েদ",
+  "book_en": "Sharh al-Aqaid",
+  "book_ar": "شرح العقائد",
+  "name_bn": "মুফতি আব্দুল্লাহ আল মামুন কাসেমী",
+  "name_en": "Mufti Abdullah al-Mamun Qasemi",
+  "name_ar": "المفتي عبد الله المأمون القاسمي",
+  "contact": ""
+ },
+ {
+  "group": "মিশকাত",
+  "book_bn": "হেদায়া ৩য়",
+  "book_en": "Al-Hidayah 3",
+  "book_ar": "الهداية ٣",
+  "name_bn": "মুফতি মিনহাজুল আবেদীন কাসেমী",
+  "name_en": "Mufti Minhajul Abedin Qasemi",
+  "name_ar": "المفتي منهاج العابدين القاسمي",
+  "contact": ""
+ },
+ {
+  "group": "মিশকাত",
+  "book_bn": "হেদায়া ৪র্থ",
+  "book_en": "Al-Hidayah 4",
+  "book_ar": "الهداية ٤",
+  "name_bn": "মুফতি মাহফুজুর রহমান সাহেব",
+  "name_en": "Mufti Mahfuzur Rahman",
+  "name_ar": "المفتي محفوظ الرحمن",
+  "contact": ""
+ },
+ {
+  "group": "মিশকাত",
+  "book_bn": "হেদায়া ৪র্থ",
+  "book_en": "Al-Hidayah 4",
+  "book_ar": "الهداية ٤",
+  "name_bn": "মুফতি আবু বকর সাহেব",
+  "name_en": "Mufti Abu Bakr",
+  "name_ar": "المفتي أبو بكر",
+  "contact": ""
+ },
+ {
+  "group": "মিশকাত",
+  "book_bn": "নুখবাতুল ফিকার",
+  "book_en": "Nukhbat al-Fikar",
+  "book_ar": "نخبة الفكر",
+  "name_bn": "মুফতি নুরুন নবী সাহেব",
+  "name_en": "Mufti Nurun Nabi",
+  "name_ar": "المفتي نور النبي",
+  "contact": ""
+ },
+ {
+  "group": "মিশকাত",
+  "book_bn": "ইসলামী আকীদা ও ভ্রান্ত মতবাদ",
+  "book_en": "Islamic creed and deviant doctrines",
+  "book_ar": "العقيدة الإسلامية والمذاهب المنحرفة",
+  "name_bn": "মুফতি আব্দুল্লাহ আল মামুন কাসেমী",
+  "name_en": "Mufti Abdullah al-Mamun Qasemi",
+  "name_ar": "المفتي عبد الله المأمون القاسمي",
+  "contact": ""
+ },
+ {
+  "group": "দাওরায়ে হাদিস",
+  "book_bn": "বোখারী শরীফ ১ম",
+  "book_en": "Sahih al-Bukhari 1",
+  "book_ar": "صحيح البخاري ١",
+  "name_bn": "আল্লামা শেখ আহমদ সাহেব দা.বা.",
   "name_en": "Allama Sheikh Ahmad",
   "name_ar": "العلامة الشيخ أحمد حفظه الله",
   "contact": ""
  },
  {
+  "group": "দাওরায়ে হাদিস",
   "book_bn": "বোখারী শরীফ ২য়",
-  "book_en": "Sahih al-Bukhari vol. 2",
+  "book_en": "Sahih al-Bukhari 2",
   "book_ar": "صحيح البخاري ٢",
-  "name_bn": "আল্লামা শোয়াইব জমিরী দা.বা.",
+  "name_bn": "আল্লামা শোয়াইব জমিরী সাহেব দা.বা.",
   "name_en": "Allama Shoaib Zamiri",
   "name_ar": "العلامة شعيب الضميري حفظه الله",
   "contact": ""
  },
  {
+  "group": "দাওরায়ে হাদিস",
   "book_bn": "মুসলিম শরীফ ১ম",
-  "book_en": "Sahih Muslim vol. 1",
+  "book_en": "Sahih Muslim 1",
   "book_ar": "صحيح مسلم ١",
-  "name_bn": "আল্লামা কেফায়াতুল্লাহ দা.বা.",
+  "name_bn": "আল্লামা কেফায়াতুল্লাহ সাহেব দা.বা.",
   "name_en": "Allama Kefayatullah",
   "name_ar": "العلامة كفاية الله حفظه الله",
   "contact": ""
  },
  {
+  "group": "দাওরায়ে হাদিস",
   "book_bn": "মুসলিম শরীফ ২য়",
-  "book_en": "Sahih Muslim vol. 2",
+  "book_en": "Sahih Muslim 2",
   "book_ar": "صحيح مسلم ٢",
   "name_bn": "আল্লামা উমর কাসেমী দা.বা.",
   "name_en": "Allama Umar Qasemi",
@@ -40,8 +914,19 @@
   "contact": ""
  },
  {
+  "group": "দাওরায়ে হাদিস",
+  "book_bn": "তিরমিযী শরীফ ১ম",
+  "book_en": "Jami at-Tirmidhi 1",
+  "book_ar": "جامع الترمذي ١",
+  "name_bn": "আল্লামা শেখ আহমদ সাহেব দা.বা.",
+  "name_en": "Allama Sheikh Ahmad",
+  "name_ar": "العلامة الشيخ أحمد حفظه الله",
+  "contact": ""
+ },
+ {
+  "group": "দাওরায়ে হাদিস",
   "book_bn": "তিরমিযী শরীফ ২য়",
-  "book_en": "Jami at-Tirmidhi vol. 2",
+  "book_en": "Jami at-Tirmidhi 2",
   "book_ar": "جامع الترمذي ٢",
   "name_bn": "আল্লামা দিদার আহমদ কাসেমী দা.বা.",
   "name_en": "Allama Didar Ahmad Qasemi",
@@ -49,51 +934,97 @@
   "contact": ""
  },
  {
+  "group": "দাওরায়ে হাদিস",
+  "book_bn": "শামায়েলে তিরমিযী",
+  "book_en": "Shamail at-Tirmidhi",
+  "book_ar": "الشمائل المحمدية للترمذي",
+  "name_bn": "আল্লামা হুমায়ূন কবীর সাহেব দা.বা.",
+  "name_en": "Allama Humayun Kabir",
+  "name_ar": "العلامة همايون كبير حفظه الله",
+  "contact": ""
+ },
+ {
+  "group": "দাওরায়ে হাদিস",
   "book_bn": "আবু দাউদ শরীফ ১ম",
-  "book_en": "Sunan Abi Dawud vol. 1",
+  "book_en": "Sunan Abi Dawud 1",
   "book_ar": "سنن أبي داود ١",
-  "name_bn": "আল্লামা কবীর আহমদ দা.বা.",
+  "name_bn": "আল্লামা কবীর আহমদ সাহেব দা.বা.",
   "name_en": "Allama Kabir Ahmad",
   "name_ar": "العلامة كبير أحمد حفظه الله",
   "contact": ""
  },
  {
+  "group": "দাওরায়ে হাদিস",
   "book_bn": "আবু দাউদ শরীফ ২য়",
-  "book_en": "Sunan Abi Dawud vol. 2",
+  "book_en": "Sunan Abi Dawud 2",
   "book_ar": "سنن أبي داود ٢",
-  "name_bn": "আল্লামা ফোরকান আহমদ দা.বা.",
+  "name_bn": "আল্লামা ফোরকান আহমদ সাহেব দা.বা.",
   "name_en": "Allama Forkan Ahmad",
   "name_ar": "العلامة فرقان أحمد حفظه الله",
   "contact": ""
  },
  {
-  "book_bn": "নাসাঈ শরীফ (পূর্ণ)",
-  "book_en": "Sunan an-Nasai (complete)",
-  "book_ar": "سنن النسائي (كاملًا)",
-  "name_bn": "আল্লামা জসিম উদ্দীন দা.বা.",
+  "group": "দাওরায়ে হাদিস",
+  "book_bn": "নাসাঈ শরীফ ১ম",
+  "book_en": "Sunan an-Nasai 1",
+  "book_ar": "سنن النسائي ١",
+  "name_bn": "আল্লামা জসিম উদ্দীন সাহেব দা.বা.",
   "name_en": "Allama Jasim Uddin",
   "name_ar": "العلامة جسيم الدين حفظه الله",
   "contact": ""
  },
  {
-  "book_bn": "ইবনে মাজাহ (পূর্ণ)",
-  "book_en": "Sunan Ibn Majah (complete)",
-  "book_ar": "سنن ابن ماجه (كاملًا)",
+  "group": "দাওরায়ে হাদিস",
+  "book_bn": "নাসাঈ শরীফ ২য়",
+  "book_en": "Sunan an-Nasai 2",
+  "book_ar": "سنن النسائي ٢",
+  "name_bn": "আল্লামা জসিম উদ্দীন সাহেব দা.বা.",
+  "name_en": "Allama Jasim Uddin",
+  "name_ar": "العلامة جسيم الدين حفظه الله",
+  "contact": ""
+ },
+ {
+  "group": "দাওরায়ে হাদিস",
+  "book_bn": "ইবনে মাজাহ ১ম",
+  "book_en": "Sunan Ibn Majah 1",
+  "book_ar": "سنن ابن ماجه ١",
   "name_bn": "আল্লামা খলীল আহমদ কুরাইশী দা.বা.",
   "name_en": "Allama Khalil Ahmad Quraishi",
   "name_ar": "العلامة خليل أحمد القريشي حفظه الله",
   "contact": ""
  },
  {
-  "book_bn": "ত্বহাবী শরীফ (পূর্ণ)",
-  "book_en": "Sharh Ma'ani al-Athar, at-Tahawi (complete)",
-  "book_ar": "شرح معاني الآثار للطحاوي (كاملًا)",
+  "group": "দাওরায়ে হাদিস",
+  "book_bn": "ইবনে মাজাহ ২য়",
+  "book_en": "Sunan Ibn Majah 2",
+  "book_ar": "سنن ابن ماجه ٢",
+  "name_bn": "আল্লামা খলীল আহমদ কুরাইশী দা.বা.",
+  "name_en": "Allama Khalil Ahmad Quraishi",
+  "name_ar": "العلامة خليل أحمد القريشي حفظه الله",
+  "contact": ""
+ },
+ {
+  "group": "দাওরায়ে হাদিস",
+  "book_bn": "ত্বহাবী শরীফ ১ম",
+  "book_en": "Sharh Maani al-Athar (Tahawi) 1",
+  "book_ar": "شرح معاني الآثار للطحاوي ١",
   "name_bn": "আল্লামা আশরাফ আলী নিজামপুরী দা.বা.",
   "name_en": "Allama Ashraf Ali Nizampuri",
   "name_ar": "العلامة أشرف علي النظامفوري حفظه الله",
   "contact": ""
  },
  {
+  "group": "দাওরায়ে হাদিস",
+  "book_bn": "ত্বহাবী শরীফ ২য়",
+  "book_en": "Sharh Maani al-Athar (Tahawi) 2",
+  "book_ar": "شرح معاني الآثار للطحاوي ٢",
+  "name_bn": "আল্লামা আশরাফ আলী নিজামপুরী দা.বা.",
+  "name_en": "Allama Ashraf Ali Nizampuri",
+  "name_ar": "العلامة أشرف علي النظامفوري حفظه الله",
+  "contact": ""
+ },
+ {
+  "group": "দাওরায়ে হাদিস",
   "book_bn": "মুয়াত্তা ইমাম মালেক",
   "book_en": "Muwatta of Imam Malik",
   "book_ar": "موطأ الإمام مالك",
@@ -103,19 +1034,11 @@
   "contact": ""
  },
  {
-  "book_bn": "শামায়েলে তিরমিযী",
-  "book_en": "Shamail at-Tirmidhi",
-  "book_ar": "الشمائل المحمدية للترمذي",
-  "name_bn": "আল্লামা হুমায়ূন কবীর দা.বা.",
-  "name_en": "Allama Humayun Kabir",
-  "name_ar": "العلامة همايون كبير حفظه الله",
-  "contact": ""
- },
- {
+  "group": "দাওরায়ে হাদিস",
   "book_bn": "মুয়াত্তা ইমাম মুহাম্মাদ",
   "book_en": "Muwatta of Imam Muhammad",
   "book_ar": "موطأ الإمام محمد",
-  "name_bn": "আল্লামা মাহবুবুল আলম দা.বা.",
+  "name_bn": "আল্লামা মাহবুবুল আলম সাহেব দা.বা.",
   "name_en": "Allama Mahbubul Alam",
   "name_ar": "العلامة محبوب العالم حفظه الله",
   "contact": ""
@@ -124,11 +1047,13 @@
 </script><script src="teachers.js"></script><script>window.TRAVEL=[];</script><script src="travel.js"></script><script>
 function editor(id,key,file,L){var d=(window[key]||[]).slice(),root=document.getElementById(id),list=document.createElement('div');root.appendChild(list);
 function btn(p,x,fn,c){var e=document.createElement('button');e.textContent=x;e.onclick=fn;if(c)e.className=c;p.appendChild(e)}
-function draw(){list.textContent='';d.forEach(function(t,i){var s=document.createElement('fieldset'),g=document.createElement('legend');g.textContent=i+1;s.appendChild(g);
-if(key==='TEACHERS'){var m=document.createElement('select');[["দাওরায়ে হাদিস", "Dawra-e-Hadith", "دورة الحديث"], ["উলূমুল হাদিস", "Ulum al-Hadith", "علوم الحديث"], ["ইলমুল কিরাআত", "Ilm al-Qira'at", "علم القراءات"], ["মিশকাত", "Mishkat", "مشكاة المصابيح"], ["শরহে বেকায়া", "Sharh al-Wiqayah", "شرح الوقاية"], ["হিফজ বিভাগ", "Hifz", "تحفيظ القرآن"], ["অন্যান্য", "Other", "أخرى"]].forEach(function(g){var o=document.createElement('option');o.value=g[0];o.textContent='জামাত: '+g[0];m.appendChild(o)});m.value=t.group||'দাওরায়ে হাদিস';m.onchange=function(){t.group=m.value};s.appendChild(m)}
+var flt=null;if(key==='TEACHERS'){flt=document.createElement('select');[["ইয়াজদহম", "Yazdaham", "الصف الحادي عشر", "জামাতে ইয়াজদহম"], ["দহম", "Daham", "الصف العاشر", "জামাতে দহম"], ["মিজান", "Mizan", "صف الميزان", "জামাতে মিজান"], ["নাহবেমীর", "Nahw Mir", "صف نحو مير", "জামাতে নাহবেমীর"], ["হেদায়াতুন্নাহু", "Hidayat al-Nahw", "صف هداية النحو", "জামাতে হেদায়াতুন্নাহু"], ["কাফিয়া", "Kafiyah", "صف الكافية", "জামাতে কাফিয়া"], ["শরহে জামি", "Sharh Jami", "صف شرح الجامي", "জামাতে শরহে জামি"], ["শরহে বেকায়া", "Sharh al-Wiqayah", "صف شرح الوقاية", "জামাতে শরহে বেকায়া"], ["জালালাইন", "Jalalayn", "صف الجلالين", "জামাতে জালালাইন"], ["মিশকাত", "Mishkat", "صف المشكاة", "জামাতে মেশকাত"], ["দাওরায়ে হাদিস", "Takmil (Dawra-e-Hadith)", "صف التكميل (دورة الحديث)", "জামাতে তাকমিল (দাওরায়ে হাদিস)"], ["উলূমুল হাদিস", "Ulum al-Hadith", "علوم الحديث", "উলূমুল হাদিস"], ["ইলমুল কিরাআত", "Ilm al-Qira'at", "علم القراءات", "ইলমুল কিরাআত"], ["হিফজ বিভাগ", "Hifz", "تحفيظ القرآن", "হিফজ বিভাগ"], ["অন্যান্য", "Other", "أخرى", "অন্যান্য"]].forEach(function(g){var o=document.createElement('option');o.value=g[0];o.textContent=g[3];flt.appendChild(o)});flt.onchange=function(){draw()};root.insertBefore(flt,list)}
+function N(x){return (x||'').normalize('NFC')}
+function draw(){list.textContent='';d.forEach(function(t,i){if(flt&&N(t.group||'দাওরায়ে হাদিস')!==N(flt.value))return;var s=document.createElement('fieldset'),g=document.createElement('legend');g.textContent=i+1;s.appendChild(g);
+if(key==='TEACHERS'){var m=document.createElement('select');[["ইয়াজদহম", "Yazdaham", "الصف الحادي عشر", "জামাতে ইয়াজদহম"], ["দহম", "Daham", "الصف العاشر", "জামাতে দহম"], ["মিজান", "Mizan", "صف الميزان", "জামাতে মিজান"], ["নাহবেমীর", "Nahw Mir", "صف نحو مير", "জামাতে নাহবেমীর"], ["হেদায়াতুন্নাহু", "Hidayat al-Nahw", "صف هداية النحو", "জামাতে হেদায়াতুন্নাহু"], ["কাফিয়া", "Kafiyah", "صف الكافية", "জামাতে কাফিয়া"], ["শরহে জামি", "Sharh Jami", "صف شرح الجامي", "জামাতে শরহে জামি"], ["শরহে বেকায়া", "Sharh al-Wiqayah", "صف شرح الوقاية", "জামাতে শরহে বেকায়া"], ["জালালাইন", "Jalalayn", "صف الجلالين", "জামাতে জালালাইন"], ["মিশকাত", "Mishkat", "صف المشكاة", "জামাতে মেশকাত"], ["দাওরায়ে হাদিস", "Takmil (Dawra-e-Hadith)", "صف التكميل (دورة الحديث)", "জামাতে তাকমিল (দাওরায়ে হাদিস)"], ["উলূমুল হাদিস", "Ulum al-Hadith", "علوم الحديث", "উলূমুল হাদিস"], ["ইলমুল কিরাআত", "Ilm al-Qira'at", "علم القراءات", "ইলমুল কিরাআত"], ["হিফজ বিভাগ", "Hifz", "تحفيظ القرآن", "হিফজ বিভাগ"], ["অন্যান্য", "Other", "أخرى", "অন্যান্য"]].forEach(function(g){var o=document.createElement('option');o.value=g[0];o.textContent='জামাত: '+g[0];m.appendChild(o)});m.value=t.group||'দাওরায়ে হাদিস';m.onchange=function(){t.group=m.value};s.appendChild(m)}
 Object.keys(L).forEach(function(k){var n=document.createElement('input');n.placeholder=L[k];n.value=t[k]||'';n.dir='auto';n.oninput=function(){t[k]=n.value};s.appendChild(n)});
-btn(s,'↑ উপরে',function(){if(i){d.splice(i-1,0,d.splice(i,1)[0]);draw()}});btn(s,'বাতিল করুন',function(){if(confirm('বাদ দেবেন?')){d.splice(i,1);draw()}});list.appendChild(s)})}
-btn(root,'+ নতুন যোগ করুন',function(){d.push({});draw();list.lastChild.scrollIntoView()});
+btn(s,'↑ উপরে',function(){var j=i-1;while(flt&&j>=0&&N(d[j].group||'দাওরায়ে হাদিস')!==N(flt.value))j--;if(j>=0){d.splice(j,0,d.splice(i,1)[0]);draw()}});btn(s,'বাতিল করুন',function(){if(confirm('বাদ দেবেন?')){d.splice(i,1);draw()}});list.appendChild(s)})}
+btn(root,'+ নতুন যোগ করুন',function(){d.push(flt?{group:flt.value}:{});draw();list.lastChild.scrollIntoView()});
 btn(root,file+' নামান',function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['window.'+key+'='+JSON.stringify(d,null,1)+';\n'],{type:'text/javascript'}));a.download=file;a.click()},'main');draw()}
 editor('teachers','TEACHERS','teachers.js',{name_bn:'নাম (বাংলা)',book_bn:'কিতাব (বাংলা)',name_en:'Name (English)',book_en:'Book (English)',name_ar:'الاسم',book_ar:'الكتاب',contact:'যোগাযোগ: ফোন বা লিংক (ঐচ্ছিক)'});
 editor('travel','TRAVEL','travel.js',{place_bn:'জায়গার নাম (বাংলা)',note_bn:'সাল বা ছোট বিবরণ (বাংলা)',place_en:'Place (English)',note_en:'Note (English)',place_ar:'المكان',note_ar:'ملاحظة'});
