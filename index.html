@@ -1063,10 +1063,10 @@ var v=(t.contact||'').trim();if(v){var a=el('a');a.textContent='📞 '+v;a.href=
 (window.POSTS||[]).forEach(function(p){if(p.cat==='_sec'&&p.title)C.push([p.id,p.title,p.title,p.title])});
 function el(t,c){var e=document.createElement(t);if(c)e.className=c;return e}
 function tri(p,t,v){var w=el(t);['bn','en','ar'].forEach(function(k,i){var s=el('span','l '+k);s.lang=k;s.textContent=v[i];w.appendChild(s)});p.appendChild(w);return w}
-C.forEach(function(c){var list=(window.POSTS||[]).filter(function(p){return p.cat===c[0]&&(p.title||p.body||p.img||p.link)});if(!list.length)return;
+C.forEach(function(c){var list=(window.POSTS||[]).filter(function(p){return p.cat===c[0]&&(p.title||p.body||p.img||p.link||(p.imgs&&p.imgs.length))});if(!list.length)return;
 var sec=el('section');sec.id='p-'+c[0];tri(sec,'h2',c.slice(1));var a=el('a');a.href='#p-'+c[0];['bn','en','ar'].forEach(function(k,i){var s=el('span','l '+k);s.textContent=c[i+1];a.appendChild(s)});nav.appendChild(a);
 list.forEach(function(p){var card=el('div','card');if(p.title){var h=el('h3');h.dir='auto';h.textContent=p.title;card.appendChild(h)}
-if(/^data:image\//.test(p.img||'')){var im=el('img');im.src=p.img;im.alt=p.title||'';im.style.cssText='width:100%;border-radius:8px';card.appendChild(im)}
+[p.img].concat(p.imgs||[]).forEach(function(u){if(!/^data:image\//.test(u||''))return;var im=el('img');im.src=u;im.alt=p.title||'';im.loading='lazy';im.style.cssText='width:100%;border-radius:8px;margin-bottom:8px';card.appendChild(im)});
 if(p.body){var x=el('div');x.dir='auto';x.style.whiteSpace='pre-wrap';x.textContent=p.body;if(p.body.length>300){var d=el('details'),m=el('summary');tri(m,'b',['পুরোটা পড়ুন','Read more','اقرأ المزيد']);d.appendChild(m);d.appendChild(x);card.appendChild(d)}else card.appendChild(x)}
 if(/^https?:\/\//i.test(p.link||'')){var l=el('a');l.href=p.link;l.target='_blank';l.rel='noopener';l.textContent='🔗 '+p.link;l.style.wordBreak='break-all';card.appendChild(l)}
 sec.appendChild(card)});box.appendChild(sec)})})();</script><script src="education.js"></script><script src="work.js"></script><script>(function(){
